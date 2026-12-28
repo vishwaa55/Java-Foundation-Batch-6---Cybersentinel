@@ -1,0 +1,50 @@
+COURSE REGISTRATIONS:
+Java            | L101 | Asha         | Score:  90 | Senior: true  | 09:10
+Java            | L102 | Ravi         | Score:  95 | Senior: false | 09:00
+Java            | L103 | Meena        | Score:  88 | Senior: true  | 09:20
+Java            | L101 | Asha         | Score:  90 | Senior: true  | 09:30
+SQL             | L101 | Asha         | Score:  90 | Senior: true  | 09:05
+SQL             | L104 | Kiran        | Score:  92 | Senior: false | 09:02
+SQL             | L105 | Priya        | Score:  85 | Senior: true  | 09:15
+DUPLICATE REMOVAL:
+Total registrations: 7
+Unique registrations: 6
+Duplicates removed: 1
+
+Promoted: Asha -> Java
+
+Promoted: Meena -> Java
+
+Promoted: Asha -> SQL
+
+Promoted: Priya -> SQL
+
+FINAL COURSE ROSTER:
+Java            | L101 | Asha         | Score:  90 | Senior: true  | 09:10
+Java            | L103 | Meena        | Score:  88 | Senior: true  | 09:20
+SQL             | L101 | Asha         | Score:  90 | Senior: true  | 09:05
+SQL             | L105 | Priya        | Score:  85 | Senior: true  | 09:15
+WAITLISTED LEARNER:
+Java            | L102 | Ravi         | Score:  95 | Senior: false | 09:00
+SQL             | L104 | Kiran        | Score:  92 | Senior: false | 09:02
+LEARNERS SORTED BY SCORE:
+L102 | Ravi         | Score:  95 | Senior: false | 09:00
+L104 | Kiran        | Score:  92 | Senior: false | 09:02
+L101 | Asha         | Score:  90 | Senior: true  | 09:10
+L103 | Meena        | Score:  88 | Senior: true  | 09:20
+L105 | Priya        | Score:  85 | Senior: true  | 09:15
+TOTAL COURSE CAPACITY:
+Total seats: 4
+ARRAYS UTILITIES:
+Sorted scores: [70, 80, 85, 90, 95]
+Score 90 found at index: 3
+
+REVERSED ROSTER:
+SQL             | L105 | Priya        | Score:  85 | Senior: true  | 09:15
+SQL             | L101 | Asha         | Score:  90 | Senior: true  | 09:05
+Java            | L103 | Meena        | Score:  88 | Senior: true  | 09:20
+Java            | L101 | Asha         | Score:  90 | Senior: true  | 09:10
+
+UNMODIFIABLE ROSTER:
+Roster size: 4
+Modification blocked: roster is unmodifiable

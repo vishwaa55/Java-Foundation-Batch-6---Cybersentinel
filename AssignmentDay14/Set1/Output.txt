@@ -1,0 +1,123 @@
+TOTAL TICKETS RECEIVED: 30
+AFTER DUPLICATE REMOVAL:
+Original tickets: 30
+Unique tickets: 25
+Duplicates removed: 5
+T1   | Asha       | Login issue            | Technical    | P5 | 2026-12-28T09:01 | Open
+T2   | Rahul      | Payment failed         | Billing      | P4 | 2026-12-28T09:02 | Open
+T3   | Priya      | Password reset         | Account      | P3 | 2026-12-28T09:03 | Resolved
+T4   | Arun       | Network issue          | Technical    | P5 | 2026-12-28T09:04 | Open
+T6   | Kiran      | Refund request         | Billing      | P3 | 2026-12-28T09:06 | Open
+T7   | Rahul      | App crash              | Technical    | P5 | 2026-12-28T09:07 | Open
+T8   | Meena      | Account locked         | Account      | P4 | 2026-12-28T09:08 | Resolved
+T9   | Arun       | Slow internet          | Technical    | P2 | 2026-12-28T09:09 | Open
+T10  | Priya      | Course access          | Account      | P3 | 2026-12-28T09:10 | Open
+T11  | Kiran      | Invoice error          | Billing      | P4 | 2026-12-28T09:11 | Open
+T14  | Meena      | Password reset         | Account      | P5 | 2026-12-28T09:14 | Open
+T15  | Arun       | Printer issue          | Technical    | P1 | 2026-12-28T09:15 | Resolved
+T16  | Priya      | Refund request         | Billing      | P4 | 2026-12-28T09:16 | Open
+T17  | Kiran      | Login issue            | Technical    | P3 | 2026-12-28T09:17 | Open
+T18  | Rahul      | Account locked         | Account      | P5 | 2026-12-28T09:18 | Open
+T19  | Meena      | Payment failed         | Billing      | P2 | 2026-12-28T09:19 | Open
+T21  | Asha       | Email issue            | Technical    | P3 | 2026-12-28T09:21 | Resolved
+T22  | Priya      | App crash              | Technical    | P5 | 2026-12-28T09:22 | Open
+T23  | Kiran      | Course access          | Account      | P2 | 2026-12-28T09:23 | Open
+T24  | Meena      | Refund request         | Billing      | P4 | 2026-12-28T09:24 | Open
+T25  | Rahul      | Slow internet          | Technical    | P1 | 2026-12-28T09:25 | Resolved
+T26  | Arun       | Payment failed         | Billing      | P3 | 2026-12-28T09:26 | Open
+T28  | Asha       | Account locked         | Account      | P4 | 2026-12-28T09:28 | Open
+T29  | Priya      | Invoice error          | Billing      | P2 | 2026-12-28T09:29 | Open
+T30  | Kiran      | App crash              | Technical    | P5 | 2026-12-28T09:30 | Open
+SORTED TICKET LIST:
+T1   | Asha       | Login issue            | Technical    | P5 | 2026-12-28T09:01 | Open
+T4   | Arun       | Network issue          | Technical    | P5 | 2026-12-28T09:04 | Open
+T7   | Rahul      | App crash              | Technical    | P5 | 2026-12-28T09:07 | Open
+T14  | Meena      | Password reset         | Account      | P5 | 2026-12-28T09:14 | Open
+T18  | Rahul      | Account locked         | Account      | P5 | 2026-12-28T09:18 | Open
+T22  | Priya      | App crash              | Technical    | P5 | 2026-12-28T09:22 | Open
+T30  | Kiran      | App crash              | Technical    | P5 | 2026-12-28T09:30 | Open
+T2   | Rahul      | Payment failed         | Billing      | P4 | 2026-12-28T09:02 | Open
+T8   | Meena      | Account locked         | Account      | P4 | 2026-12-28T09:08 | Resolved
+T11  | Kiran      | Invoice error          | Billing      | P4 | 2026-12-28T09:11 | Open
+T16  | Priya      | Refund request         | Billing      | P4 | 2026-12-28T09:16 | Open
+T24  | Meena      | Refund request         | Billing      | P4 | 2026-12-28T09:24 | Open
+T28  | Asha       | Account locked         | Account      | P4 | 2026-12-28T09:28 | Open
+T3   | Priya      | Password reset         | Account      | P3 | 2026-12-28T09:03 | Resolved
+T6   | Kiran      | Refund request         | Billing      | P3 | 2026-12-28T09:06 | Open
+T10  | Priya      | Course access          | Account      | P3 | 2026-12-28T09:10 | Open
+T17  | Kiran      | Login issue            | Technical    | P3 | 2026-12-28T09:17 | Open
+T21  | Asha       | Email issue            | Technical    | P3 | 2026-12-28T09:21 | Resolved
+T26  | Arun       | Payment failed         | Billing      | P3 | 2026-12-28T09:26 | Open
+T9   | Arun       | Slow internet          | Technical    | P2 | 2026-12-28T09:09 | Open
+T19  | Meena      | Payment failed         | Billing      | P2 | 2026-12-28T09:19 | Open
+T23  | Kiran      | Course access          | Account      | P2 | 2026-12-28T09:23 | Open
+T29  | Priya      | Invoice error          | Billing      | P2 | 2026-12-28T09:29 | Open
+T15  | Arun       | Printer issue          | Technical    | P1 | 2026-12-28T09:15 | Resolved
+T25  | Rahul      | Slow internet          | Technical    | P1 | 2026-12-28T09:25 | Resolved
+WORK QUEUE:
+Serving tickets by priority:
+Serving Ticket 1 | Priority: 5
+Serving Ticket 4 | Priority: 5
+Serving Ticket 7 | Priority: 5
+Serving Ticket 14 | Priority: 5
+Serving Ticket 18 | Priority: 5
+Serving Ticket 22 | Priority: 5
+Serving Ticket 30 | Priority: 5
+Serving Ticket 2 | Priority: 4
+Serving Ticket 8 | Priority: 4
+Serving Ticket 11 | Priority: 4
+Serving Ticket 16 | Priority: 4
+Serving Ticket 24 | Priority: 4
+Serving Ticket 28 | Priority: 4
+Serving Ticket 3 | Priority: 3
+Serving Ticket 6 | Priority: 3
+Serving Ticket 10 | Priority: 3
+Serving Ticket 17 | Priority: 3
+Serving Ticket 21 | Priority: 3
+Serving Ticket 26 | Priority: 3
+Serving Ticket 9 | Priority: 2
+Serving Ticket 19 | Priority: 2
+Serving Ticket 23 | Priority: 2
+Serving Ticket 29 | Priority: 2
+Serving Ticket 15 | Priority: 1
+Serving Ticket 25 | Priority: 1
+ TICKETS PER CATEGORY:
+Account : 7
+Technical : 10
+Billing : 8
+TICKETS PER USER:
+Arun : 4
+Asha : 3
+Kiran : 5
+Meena : 4
+Priya : 5
+Rahul : 4
+REMOVING RESOLVED TICKETS:
+Removing Ticket: 3
+Removing Ticket: 8
+Removing Ticket: 15
+Removing Ticket: 21
+Removing Ticket: 25
+Resolved tickets removed: 5
+Remaining open tickets: 20
+FINAL OPEN TICKETS:
+T1   | Asha       | Login issue            | Technical    | P5 | 2026-12-28T09:01 | Open
+T2   | Rahul      | Payment failed         | Billing      | P4 | 2026-12-28T09:02 | Open
+T4   | Arun       | Network issue          | Technical    | P5 | 2026-12-28T09:04 | Open
+T6   | Kiran      | Refund request         | Billing      | P3 | 2026-12-28T09:06 | Open
+T7   | Rahul      | App crash              | Technical    | P5 | 2026-12-28T09:07 | Open
+T9   | Arun       | Slow internet          | Technical    | P2 | 2026-12-28T09:09 | Open
+T10  | Priya      | Course access          | Account      | P3 | 2026-12-28T09:10 | Open
+T11  | Kiran      | Invoice error          | Billing      | P4 | 2026-12-28T09:11 | Open
+T14  | Meena      | Password reset         | Account      | P5 | 2026-12-28T09:14 | Open
+T16  | Priya      | Refund request         | Billing      | P4 | 2026-12-28T09:16 | Open
+T17  | Kiran      | Login issue            | Technical    | P3 | 2026-12-28T09:17 | Open
+T18  | Rahul      | Account locked         | Account      | P5 | 2026-12-28T09:18 | Open
+T19  | Meena      | Payment failed         | Billing      | P2 | 2026-12-28T09:19 | Open
+T22  | Priya      | App crash              | Technical    | P5 | 2026-12-28T09:22 | Open
+T23  | Kiran      | Course access          | Account      | P2 | 2026-12-28T09:23 | Open
+T24  | Meena      | Refund request         | Billing      | P4 | 2026-12-28T09:24 | Open
+T26  | Arun       | Payment failed         | Billing      | P3 | 2026-12-28T09:26 | Open
+T28  | Asha       | Account locked         | Account      | P4 | 2026-12-28T09:28 | Open
+T29  | Priya      | Invoice error          | Billing      | P2 | 2026-12-28T09:29 | Open
+T30  | Kiran      | App crash              | Technical    | P5 | 2026-12-28T09:30 | Open
