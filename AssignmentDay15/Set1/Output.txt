@@ -1,0 +1,80 @@
+ ALL ORDERS:                                                          
+Order ID: 101 | Customer: Asha       | Amount: 6000.00
+Order ID: 102 | Customer: Rahul      | Amount: 3000.00
+Order ID: 103 | Customer: Priya      | Amount: 0.00
+Order ID: 104 | Customer: Arun       | Amount: 4500.00
+Order ID: 105 | Customer: Meena      | Amount: 2500.00
+Order ID: 106 | Customer: Kiran      | Amount: 7000.00
+Order ID: 107 | Customer: Vijay      | Amount: 5500.00
+Order ID: 108 | Customer: Divya      | Amount: 1500.00
+Order ID: 109 | Customer: Naveen     | Amount: 8000.00
+Order ID: 110 | Customer: Anu        | Amount: 4000.00
+
+ VALID ORDERS: 
+Order ID: 101 | Customer: Asha       | Amount: 6000.00
+Order ID: 102 | Customer: Rahul      | Amount: 3000.00
+Order ID: 108 | Customer: Divya      | Amount: 1500.00
+Order ID: 110 | Customer: Anu        | Amount: 4000.00
+Valid order count: 4
+
+ PRIORITY ORDERS: 
+Order ID: 101 | Customer: Asha       | Amount: 6000.00
+Order ID: 103 | Customer: Priya      | Amount: 0.00
+Order ID: 106 | Customer: Kiran      | Amount: 7000.00
+Order ID: 107 | Customer: Vijay      | Amount: 5500.00
+Order ID: 109 | Customer: Naveen     | Amount: 8000.00
+Order ID: 110 | Customer: Anu        | Amount: 4000.00
+
+ OUT OF STOCK ORDERS 
+Order ID: 105 | Customer: Meena      | Amount: 2500.00
+Order ID: 109 | Customer: Naveen     | Amount: 8000.00
+
+ PAYMENT CALCULATION 
+
+Order ID: 101
+Original Amount: 6000.00
+After Discount: 5400.00
+Tax (18%): 972.00
+Final Payable: 6372.00
+
+Order ID: 102
+Original Amount: 3000.00
+After Discount: 2700.00
+Tax (18%): 486.00
+Final Payable: 3186.00
+
+Order ID: 108
+Original Amount: 1500.00
+After Discount: 1350.00
+Tax (18%): 243.00
+Final Payable: 1593.00
+
+Order ID: 110
+Original Amount: 4000.00
+After Discount: 3600.00
+Tax (18%): 648.00
+Final Payable: 4248.00
+
+ OPTIONAL DEMONSTRATION: 
+Customer: Asha
+Order using orElse: null
+Order not found
+
+ ANONYMOUS CLASS VS LAMBDA:
+Anonymous class result:
+101
+106
+107
+109
+Lambda result:
+101
+106
+107
+109
+
+Orders above 4000:
+Order ID: 101 | Customer: Asha       | Amount: 6000.00
+Order ID: 104 | Customer: Arun       | Amount: 4500.00
+Order ID: 106 | Customer: Kiran      | Amount: 7000.00
+Order ID: 107 | Customer: Vijay      | Amount: 5500.00
+Order ID: 109 | Customer: Naveen     | Amount: 8000.00

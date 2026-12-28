@@ -1,0 +1,28 @@
+Early-bird discount configured.                                            
+Sibling discount configured.
+Scholarship discount configured.
+
+Discount Calculation:
+Base Fee: Rs.20000.0
+After Early-bird: Rs.18000.0
+After All Discounts: Rs.16100.0
+After Discounts + 18% Tax: Rs.18998.0
+Reverse Discount Order: Rs.16245.0
+
+Refactored Fee Processing:
+Asha
+Rahul
+Asha -> Rs.16100.0
+Rahul -> Rs.13500.0
+Priya -> Rs.22750.0
+
+Method References:
+Valid fee? true
+Formatted Fee: Rs.16100.00
+Cleaned name: Asha
+Created: Karthik - Base Fee: Rs.18000.0
+
+Optional Demonstration:
+Asha's calculated fee: Rs.16100.0
+Found student: Asha
+Missing student fee: 0.0
