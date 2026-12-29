@@ -1,0 +1,6 @@
+AuditWriter closed
+Accepted: 196
+Rejected: 4
+Failures: {InvalidAmountException=4}
+Totals by mode: {CARD=524567.36, IMPS=621866.92, NEFT=741259.24, UPI=669694.52}
+Close order: AuditWriter, then BufferedReader
