@@ -1,0 +1,85 @@
+1.
+booked = 7, seatsLeft = -2
+
+2.
+booked = 6, seatsLeft = -1
+
+booked = 6, seatsLeft = -7
+
+booked = 6, seatsLeft = -3
+
+booked = 10, seatsLeft = -6
+
+booked = 8, seatsLeft = -3
+
+booked = 6, seatsLeft = -4
+
+booked = 6, seatsLeft = -4
+
+booked = 9, seatsLeft = -2
+
+booked = 8, seatsLeft = -4
+
+booked = 6, seatsLeft = -4
+
+3.
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+4.
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+booked = 5, seatsLeft = 0
+
+5.
+booked = 12, seatsLeft = -7
+
+booked = 12, seatsLeft = -7
+
+booked = 12, seatsLeft = -7
+
+booked = 12, seatsLeft = -7
+
+booked = 12, seatsLeft = -7
+
+6.
+udyDay17.CounterRace
+plain 716560 33 ms
+synchronized 1000000 49 ms
+atomic 1000000 36 ms
+lock 1000000 20 ms
+
+7.

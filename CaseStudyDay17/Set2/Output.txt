@@ -1,0 +1,40 @@
+TASK 1: Sequential:
+Anita -> 85.0
+Bharath -> 75.0
+Chitra -> 91.66666666666667
+Dev -> 65.0
+Esha -> 80.0
+Farhan -> 60.0
+sequential: 1817 ms
+
+TASK 2: Fixed Thread Pool:
+Anita -> 85.0
+Bharath -> 75.0
+Chitra -> 91.66666666666667
+Dev -> 65.0
+Esha -> 80.0
+Farhan -> 60.0
+parallel: 607 ms
+
+TASK 3: Pool Comparison:
+threads 1: 1806 ms
+threads 2: 903 ms
+threads 3: 603 ms
+threads 6: 303 ms
+
+TASK 4: Exception Handling:
+Anita -> 85.0
+Bharath -> 75.0
+Chitra -> 91.66666666666667
+Dev -> 65.0
+Esha -> 80.0
+Farhan -> 60.0
+Gita failed: no marks for Gita
+
+TASK 5: Timeout:
+slow paper not ready after 500 ms
+
+TASK 6: Virtual Threads:
+fixed pool of 4: 7516 ms
+class average: 80.0
+virtual threads: 332 ms

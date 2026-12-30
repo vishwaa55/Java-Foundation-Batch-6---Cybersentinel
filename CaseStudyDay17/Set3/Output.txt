@@ -1,0 +1,31 @@
+﻿ AuditDemo.java
+request-2: bharath did download
+request-3: chitra did logout
+request-1: anita did login
+main: null
+Exit code: 0
+
+ Heartbeat.java
+daemon? true
+heartbeat
+heartbeat
+heartbeat
+heartbeat
+main: portal closing
+Exit code: 0
+
+ Monitor.java
+HashMap total: 27254
+ConcurrentHashMap total: 40000
+HashMap accepted a null key
+ConcurrentHashMap rejected a null key
+Exit code: 0
+
+ ReportWorker.java
+NEW
+TIMED_WAITING
+report stopped after 3 pages
+TERMINATED
+Exit code: 0
+
+
